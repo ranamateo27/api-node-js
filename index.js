@@ -8,13 +8,20 @@ require("dotenv").config();
 //request, response
 app.get("/api/hello", (req, res) => {
   var nombre = "Pichulin";
-  res.send(`Hi mi name is ${nombre}`);
-});
+  res.status(200).json({ mensaje: `Hola mi nombre es ${nombre}, bienvenido a mi API REST` })
+})
 
 //POST
 app.post("/api/hello", (req, res) => {
-  console.log(req.body);
-  res.send("POST request received");
+  const{nombre, apellidos} = req.body;
+  console.log(nombre, apellidos)
+  res.status(201).json({mensaje: 'se recibio correctamente'})
+})
+
+app.post("/api/producto", (req, res) => {
+  const{nombre, precio} = req.body;
+  console.log(nombre, precio)
+  res.status(201).json({mensaje: 'se recibio correctamente el producto'})
 })
 
 app.listen(process.env.PORT, () => {
