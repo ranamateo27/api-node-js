@@ -5,7 +5,7 @@ app.use(express.json());
 
 require("dotenv").config();
 
-//request, response
+//request, response, 
 app.get("/api/hello", (req, res) => {
   var nombre = "Pichulin";
   res.send(`Hi mi name is ${nombre}`);
