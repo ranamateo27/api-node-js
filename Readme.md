@@ -1,0 +1,11 @@
+/* API REST con Node.js y Express
+
+Este proyecto es una API REST desarrollada con Node.js y Express. Su objetivo principal es demostrar el manejo básico de rutas y solicitudes HTTP, permitiendo enviar y recibir información en formato JSON. La aplicación cuenta con dos endpoints principales: uno de tipo GET, que devuelve un mensaje con un saludo, y otro de tipo POST, que recibe datos enviados desde el cliente (como nombre y apellidos) y responde confirmando la recepción de la información. El servidor utiliza variables de entorno definidas en un archivo .env, lo que facilita su configuración y ejecución en diferentes entornos.
+
+Para el desarrollo de este proyecto se emplearon tecnologías como Node.js, Express y Dotenv. Node.js permite ejecutar JavaScript en el servidor, Express facilita la creación de rutas y controladores, y Dotenv gestiona las variables de entorno de forma sencilla y segura.
+
+La instalación del proyecto es simple. Primero, se debe clonar el repositorio con el comando git clone <URL_DEL_REPOSITORIO> y acceder a la carpeta del proyecto con cd api-rest-nodejsss. Luego, se instalan las dependencias necesarias utilizando npm install. Después de eso, es necesario crear un archivo llamado .env en la raíz del proyecto, donde se especifica el puerto en el que se ejecutará el servidor, por ejemplo: PORT=3000. Finalmente, se inicia la aplicación con npm start o node index.js.
+
+Una vez en ejecución, la API estará disponible en el puerto configurado. Al realizar una solicitud GET a la ruta /api/hello, el servidor responde con un mensaje de saludo en formato JSON. Por otro lado, al enviar una solicitud POST a la misma ruta con un cuerpo JSON que incluya el nombre y los apellidos, el servidor procesa los datos y devuelve un mensaje confirmando que la información fue recibida correctamente.
+
+En resumen, este proyecto es un ejemplo práctico y funcional de cómo crear una API REST con Node.js y Express, ideal para quienes están aprendiendo sobre el desarrollo backend y desean comprender los fundamentos del manejo de solicitudes HTTP, el uso de JSON y la configuración de entornos de desarrollo con variables dinámicas.*\
